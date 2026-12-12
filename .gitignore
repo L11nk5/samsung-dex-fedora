@@ -1,0 +1,13 @@
+# Local Wine environment and installed application
+/prefix/
+
+# Samsung's proprietary Windows installer: download separately from Samsung
+/SamsungDeXSetupWin.exe
+
+# Runtime logs
+/registro.log
+*.log
+
+# Editor and operating-system metadata
+.DS_Store
+Thumbs.db
