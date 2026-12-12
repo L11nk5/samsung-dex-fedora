@@ -2,6 +2,16 @@
 
 Este projeto organiza um prefixo Wine para executar o aplicativo **Samsung DeX para Windows** no Fedora. Não é uma versão Linux oficial do DeX: ele usa o instalador Windows da Samsung dentro do Wine.
 
+## Ícones
+
+| Ação | Script | Ícone |
+| --- | --- | --- |
+| Abrir o DeX | `abrir.sh` | <img src="assets/icons/samsung-dex.png" alt="Samsung DeX" width="48"> |
+| Abrir o menu | `menu.sh` | <img src="assets/icons/menu.svg" alt="Menu" width="48"> |
+| Instalar ou reparar | `instalar.sh` | <img src="assets/icons/install.svg" alt="Instalação" width="48"> |
+
+Os ícones usados nesta tabela estão em `assets/icons/`. Créditos e licenças estão em [`assets/icons/ATTRIBUTION.md`](assets/icons/ATTRIBUTION.md).
+
 ## Situação testada
 
 - O Samsung DeX para Windows foi instalado e iniciado pelo prefixo Wine deste projeto.
